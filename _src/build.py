@@ -5,7 +5,7 @@ D=json.load(open(SRC+"/data.json",encoding="utf-8"));P=D["projects"]
 FULL={'1600210491369': 'e753d80a41f3', '1618220179428': '22790b461013', '1600573472591': 'ee6b68d14c68', '1600566752355': '35792bedcfea', '1580489944761': '15a19d654956', '1500648767791': '00dcc994a43e'}
 U=lambda i,w=1200:f"https://images.unsplash.com/photo-{i}-{FULL[i]}?auto=format&fit=crop&w={w}&q=80"
 NAV=[("projektai.html","Projektai"),("paslaugos.html","Paslaugos"),("kainos.html","Kainos"),("apie.html","Apie mus"),("kontaktai.html","Kontaktai")]
-FONT="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap"
+FONT="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap"
 def page(f,title,desc,body,cur=None,extra="",index=True):
     nav="".join(f'<a href="{h}"'+(' aria-current="page"' if h==f else "")+f">{t}</a>" for h,t in NAV)
     ft="".join(f'<a href="{h}">{t}</a>' for h,t in NAV)
